@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaPass - Tickets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tickets.html">Tickets</a>
+    <a href="conservation.html">Conservation</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section>
+    <h2>Book Your Ticket</h2>
+    <form>
+      <label>Your Name:
+        <input type="text" id="name" placeholder="Enter your name">
+      </label>
+      <label>Visit Date:
+        <input type="date" id="date">
+      </label>
+      <label>Ticket Type:
+        <select id="type" onchange="calculateTotal()">
+          <option value="100">Child - ₹100</option>
+          <option value="200" selected>Adult - ₹200</option>
+          <option value="150">Student - ₹150</option>
+        </select>
+      </label>
+      <label>Number of Tickets:
+        <input type="number" id="qty" value="1" min="1" oninput="calculateTotal()">
+      </label>
+      <label>
+        <input type="checkbox" id="donate" onchange="calculateTotal()"> Add ₹150 donation for ocean conservation
+      </label>
+      <p id="total">Total: ₹200</p>
+      <button type="button" onclick="bookTicket()">Book Now</button>
+    </form>
+    <p id="message"></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 AquaPass - Save the Ocean</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AquaPass - Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tickets.html">Tickets</a>
+    <a href="conservation.html">Conservation</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="hero">
+    <h1>Welcome to AquaPass</h1>
+    <p>Buy your aquarium and marine park tickets online and help save our oceans!</p>
+    <img src="ocean.jpg" alt="Beautiful ocean with fish">
+    <br><br>
+    <button onclick="toggleSound()" id="soundBtn">Play Ocean Sound</button>
+    <audio id="oceanSound" loop>
+      <source src="waves.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <section>
+    <h2>About AquaPass</h2>
+    <p>
+      AquaPass is a smart ticketing website for aquariums and marine parks.
+      You can book tickets from home and skip the long lines. A part of every ticket
+      goes to marine conservation projects like cleaning beaches and protecting sea turtles.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 AquaPass - Save the Ocean. <br> Demo Website by Raiyan Khan & Shreyansh panchal.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
